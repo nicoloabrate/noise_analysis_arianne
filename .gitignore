@@ -1,0 +1,106 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Python packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Editable installs / local package metadata
+src/*.egg-info/
+*.dist-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Data outputs / analysis artifacts
+outputs/
+results/
+figures/
+plots/
+reports/
+tmp/
+temp/
+
+# Large raw data files
+data/raw/
+*.root
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# Keep data folder structure if needed
+!data/.gitkeep
+!data/raw/.gitkeep
+
+# Local notebooks outputs
+notebooks/.ipynb_checkpoints/
+
+# Coverage / docs builds
+docs/_build/
+site/
+
+# CMake / compiled build leftovers
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# macOS resource forks
+._*
